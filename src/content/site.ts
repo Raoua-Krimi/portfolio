@@ -10,10 +10,11 @@ export const site = {
     "Product designer with 5+ years of experience creating high-converting, accessible digital experiences: website redesigns, design systems, brand identities and motion.",
   url: "https://raoua.design", // TODO: real domain
   email: "raouakrimi@gmail.com",
+  calendly: "https://calendly.com/raouakrimi/30min",
   resume: "", // TODO: /raoua-resume.pdf once the file is in public/
   social: {
     linkedin: "https://www.linkedin.com/in/rawaa-krimi-289b7819b/",
-    behance: "", // TODO
+    behance: "https://www.behance.net/rawaakrimi",
     instagram: "", // TODO
   },
   portrait: images.home.portrait,
@@ -82,7 +83,7 @@ export const projects: Project[] = [
   },
   {
     slug: "flyingshapes",
-    company: "Kiimkern", // TODO: confirm the spelling
+    company: "Kimkern",
     year: "2026",
     title: "Flyingshapes Brand and Web Design",
     summary: "A brand, website and social presence that make a VR design tool for automotive designers feel tangible on a flat screen.",

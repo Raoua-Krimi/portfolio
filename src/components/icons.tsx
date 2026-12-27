@@ -15,6 +15,9 @@ const base = {
 export const MailIcon = ({ className }: P) => (
   <svg {...base} className={className}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
 );
+export const CalendarIcon = ({ className }: P) => (
+  <svg {...base} className={className}><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>
+);
 export const ArrowRightIcon = ({ className }: P) => (
   <svg {...base} className={className}><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
 );

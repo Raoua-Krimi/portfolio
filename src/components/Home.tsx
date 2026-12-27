@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { hero, projects, site, strengths, tools, type Project } from "@/content/site";
-import { ArrowRightIcon, LinkedinIcon, MailIcon } from "./icons";
+import { ArrowRightIcon, CalendarIcon, LinkedinIcon, MailIcon } from "./icons";
 import { ButtonLink, Container, SectionHeading, Tag, stagger } from "./ui";
 
 export function Hero() {
@@ -257,7 +257,10 @@ export function Contact() {
           Have a project in mind? I’d love to hear about it.
         </p>
         <div data-reveal style={stagger(3, 120)} className="mt-10 flex flex-wrap justify-center gap-3">
-          <ButtonLink href={email} magnetic>
+          <ButtonLink href={site.calendly} magnetic>
+            <CalendarIcon className="h-4 w-4" /> Book a call
+          </ButtonLink>
+          <ButtonLink href={email} variant="secondary" magnetic>
             <MailIcon className="h-4 w-4" /> Email
           </ButtonLink>
           <ButtonLink href={linkedin} variant="secondary" magnetic>
