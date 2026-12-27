@@ -11,7 +11,7 @@ export const site = {
   url: "https://raoua.design", // TODO: real domain
   email: "raouakrimi@gmail.com",
   calendly: "https://calendly.com/raouakrimi/30min",
-  resume: "", // TODO: /raoua-resume.pdf once the file is in public/
+  resume: "/raoua-krimi-resume.pdf",
   social: {
     linkedin: "https://www.linkedin.com/in/rawaa-krimi-289b7819b/",
     behance: "https://www.behance.net/rawaakrimi",
@@ -83,20 +83,13 @@ export const projects: Project[] = [
   },
   {
     slug: "flyingshapes",
-    company: "Kimkern",
-    year: "2026",
+    company: "Kiimkern",
+    year: "2022–2024",
     title: "Flyingshapes Brand and Web Design",
     summary: "A brand, website and social presence that make a VR design tool for automotive designers feel tangible on a flat screen.",
     tags: ["Product design", "Brand design", "UX Research"],
     image: images.flyingshapes.card,
     wide: true,
-  },
-  {
-    company: "The Flex Academy",
-    year: "2025",
-    title: "The Flex Academy",
-    summary: "Case study in progress.", // TODO: summary, image and case study
-    tags: ["UX Design", "Brand design"],
   },
   {
     slug: "myrhis",
